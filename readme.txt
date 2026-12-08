@@ -74,116 +74,116 @@ This plugin sends data to an external service, useful links below.
 = 1.0.13 =
 Release Date: 26 November, 2026
 
-    * Compatibility: WooCommerce 11.3.1
+* Compatibility: WooCommerce 11.3.1
 
 
 = 1.0.12 =
 Release Date: 19 November, 2026
 
-    * Bug Fix: link al premium nella lingua dell'utente, con tracciamento
+* Bug Fix: link al premium nella lingua dell'utente, con tracciamento
 
 
 = 1.0.11 =
 Release Date: 12 November, 2026
 
-    * Compatibility: WooCommerce 11.3.0
+* Compatibility: WooCommerce 11.3.0
 
 
 = 1.0.10 =
 Release Date: 5 November, 2026
 
-    * Compatibility: WooCommerce 11.2.2
+* Compatibility: WooCommerce 11.2.2
 
 
 = 1.0.9 =
 Release Date: 15 October, 2026
 
-    * Compatibility: WooCommerce 11.2.1
+* Compatibility: WooCommerce 11.2.1
 
 
 = 1.0.8 =
 Release Date: 8 October, 2026
 
-    * Compatibility: WooCommerce 11.2.0
+* Compatibility: WooCommerce 11.2.0
 
 
 = 1.0.7 =
 Release Date: 24 September, 2026
 
-    * Compatibility: WooCommerce 11.1.2
+* Compatibility: WooCommerce 11.1.2
 
 
 = 1.0.6 =
 Release Date: 10 September, 2026
 
-    * Compatibility: WooCommerce 11.1.0
+* Compatibility: WooCommerce 11.1.0
 
 
 = 1.0.5 =
 Release Date: 20 August, 2026
 
-    * Compatibility: WordPress 7.1
+* Compatibility: WordPress 7.1
 
 
 = 1.0.4 =
 Release Date: 13 August, 2026
 
-    * Compatibility: WordPress 7.0
-    * Compatibility: WooCommerce 11.0.1
+* Compatibility: WordPress 7.0
+* Compatibility: WooCommerce 11.0.1
 
 
 = 1.0.3 =
 Release Date: 12 June, 2025
 
-    * Enhancement: HPOS compatibility
-    * Enhancement: Support WordPress 6.8.1
-    * Enhancement: Support WooCommerce 9.9.3
-    * Enhancement: WP Coding Standards 
-    * Update: (Premium) Plugin Update Checker
-    * Bug fix: Creation of dynamic property deprecated
+* Enhancement: HPOS compatibility
+* Enhancement: Support WordPress 6.8.1
+* Enhancement: Support WooCommerce 9.9.3
+* Enhancement: WP Coding Standards 
+* Update: (Premium) Plugin Update Checker
+* Bug fix: Creation of dynamic property deprecated
 
 
 = 1.0.2 =
 Release Date: 20 September, 2023
 
-    * Enhancement: Option to set checkout subscription enabled by default
+* Enhancement: Option to set checkout subscription enabled by default
 
 
 = 1.0.1 =
 Release Date: 2 September, 2023
 
-    * Enhancement: Support WordPress 6.3.1
-    * Update: (Premium) Plugin Update Checker
-    * Bug fix: Link broken in admin page 
+* Enhancement: Support WordPress 6.3.1
+* Update: (Premium) Plugin Update Checker
+* Bug fix: Link broken in admin page 
 
 
 = 1.0.0 =
 Release Date: 11 May, 2023
 
-    * Enhancement: (Premium) Newsletter subscription in checkout page 
-    * Enhancement: (Premium) License key notification for admin
-    * Enhancement: Support WordPress 6.2 
-    * Update: (Premium) Plugin Update Checker
-    * Update: Translations 
-    * Bug fix: MailUp subscription confirmation not sent 
+* Enhancement: (Premium) Newsletter subscription in checkout page 
+* Enhancement: (Premium) License key notification for admin
+* Enhancement: Support WordPress 6.2 
+* Update: (Premium) Plugin Update Checker
+* Update: Translations 
+* Bug fix: MailUp subscription confirmation not sent 
 
 
 = 0.9.2 =
 Release Date: 6 November, 2022
 
-    * Enhancement : Internationalization 
+* Enhancement : Internationalization 
 
 
 = 0.9.1 =
 Release Date: 18 February, 2022
 
-    * Enhancement : Useful links in admin sidebar
-    * Bug fix: Premium plugin name in admin
-    * Bug fix: Premium Key form in admin 
+* Enhancement : Useful links in admin sidebar
+* Bug fix: Premium plugin name in admin
+* Bug fix: Premium Key form in admin 
 
 
 = 0.9.0 =
 Release Date: 16 July, 2021
 
-    * First release.
+* First release.
 
