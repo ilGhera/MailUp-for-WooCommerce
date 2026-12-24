@@ -1,8 +1,8 @@
 === MailUp for WooCommerce === 
 Contributors: ghera74
 Tags: MailUp, WooCommerce, newsletter, follow up, pre-sell
-Version: 1.0.15
-Stable tag: 1.0.15
+Version: 1.0.16
+Stable tag: 1.0.16
 Requires at least: 4.0
 Tested up to: 7.2
 License: GPLv3
@@ -69,6 +69,12 @@ This plugin sends data to an external service, useful links below.
 
 
 == Changelog ==
+
+
+= 1.0.16 =
+Release Date: 24 December, 2026
+
+* Compatibility: WooCommerce 11.4.1
 
 
 = 1.0.15 =
